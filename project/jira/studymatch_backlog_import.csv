@@ -1,0 +1,49 @@
+Issue ID,Parent ID,Issue Type,Summary,Description,Story point estimate,Priority,Labels
+E1,,Epic,Discovery and set-up,Epic for discovery and set-up.,,Medium,sprint-0
+E2,,Epic,Accounts and profiles,Epic for accounts and profiles.,,Medium,sprint-1
+E3,,Epic,Matching and privacy,Epic for matching and privacy.,,Medium,sprint-2
+E4,,Epic,"Groups, chat and booking","Epic for groups, chat and booking.",,Medium,sprint-3
+E5,,Epic,"Trial, quality and release","Epic for trial, quality and release.",,Medium,sprint-4
+E6,,Epic,Later (parked ideas),Epic for later (parked ideas).,,Medium,later
+S1,E1,Story,Run student survey,Survey students about how they find study partners. Target 40+ responses.,2,High,sprint-0
+S2,E1,Story,Interview students and a tutor,Six student interviews and one tutor interview. Summarise what matters in a match.,2,High,sprint-0
+S3,E1,Story,Set up GitHub repository and CI,"Repo, branch rules, GitHub Actions running lint and tests on every pull request.",2,High,sprint-0
+S4,E1,Story,"Set up Jira project, backlog and boards","Epics, stories, story points, risk register and dashboard.",1,Medium,sprint-0
+S5,E1,Story,Start privacy review,"List personal data collected, why it is needed and how it is protected (Australian Privacy Principles).",1,Medium,sprint-0
+S6,E2,Story,Sign up with university email code,"As a student, I want to sign up with my university email so only students can join. Six-digit code, expires in 10 minutes.",3,Highest,sprint-1
+S7,E2,Story,Sign in and sign out,"As a student, I want to sign in and out securely.",2,High,sprint-1
+S8,E2,Story,Add units to my profile,"As a student, I want to add the units I am taking so I am matched within them.",2,High,sprint-1
+S9,E2,Story,Mark free time on a weekly grid,"As a student, I want to mark when I am free on a weekly grid so I am matched with people who can actually meet.",5,Highest,sprint-1
+S10,E2,Story,Choose study style and goals,"As a student, I want to say how I like to study and what I want from a group.",2,Medium,sprint-1
+S11,E2,Story,Wireframes tested with 5 students,"Figma wireframes for sign-up, profile and matches. Think-aloud test with 5 students.",3,High,sprint-1
+S12,E2,Story,Privacy notice on sign-up,Plain-language notice of what other students can see.,1,Medium,sprint-1
+S13,E3,Story,Matching service v1,"As a student, I want to see suggested groups in my unit so I do not have to ask strangers. Score pairs on free time, study style and goals.",8,Highest,sprint-2
+S14,E3,Story,Match suggestions page,"List suggestions with unit, shared hours and score.",3,High,sprint-2
+S15,E3,Story,Accept or decline a match,Declining is private. Group opens when everyone accepts.,3,High,sprint-2
+S16,E3,Story,Keep details private until accepted,"As a student, I want my details hidden until I accept so I feel safe. Show only first name, units and study-style tag.",3,Highest,sprint-2
+S17,E3,Story,Seed test data,120 fake student profiles for testing matching.,2,Medium,sprint-2
+S18,E3,Story,Nightly matching re-run,node-cron job re-runs matching every night.,2,Medium,sprint-2
+S19,E4,Story,Create group when all members accept,Group page with members and unit.,3,High,sprint-3
+S20,E4,Story,Real-time group chat,"As a group member, I want to chat with my group in real time (Socket.IO).",5,Highest,sprint-3
+S21,E4,Story,Book a session at a shared free time,"As a group member, I want to book a time when everyone is free.",5,Highest,sprint-3
+S22,E4,Story,Calendar (.ics) export,"As a group member, I want to add the session to my own calendar.",2,Medium,sprint-3
+S23,E4,Story,Unit board for small units,"As a student in a small unit, I want a unit board so I can still find people.",3,High,sprint-3
+S24,E4,Story,Session location options,"Library room, other campus space or online.",1,Medium,sprint-3
+S25,E4,Story,Allow groups of two,Pitch feedback: small units need two-person groups.,1,High,sprint-3
+S26,E4,Story,Chat history paging,Load 50 messages at a time.,2,Low,sprint-3
+S27,E4,Story,Leave a group and pause matching,Group settings: Leave. Profile: pause matching.,2,Medium,sprint-3
+S28,E5,Story,Session reminders,"As a student, I want a reminder before a session so I do not forget. Email the day before, in-app one hour before.",2,High,sprint-4
+S29,E5,Story,Session check-ins,One-tap check-in after a session: did it happen and was it useful?,2,High,sprint-4
+S30,E5,Story,Report button and admin queue,"As a student, I want to report bad behaviour so the space stays respectful.",3,Highest,sprint-4
+S31,E5,Story,Matching v2: free time weighted highest,"Sprint 2 review feedback. Weights: free time 55, style 25, goals 20.",3,Highest,sprint-4
+S32,E5,Story,Tap-to-select availability grid,Replace drop-down menus with tap-to-select slots.,2,Medium,sprint-4
+S33,E5,Story,Accessibility fixes (WCAG 2.2 AA),"Contrast, focus outlines, screen reader labels. axe and NVDA checks.",3,High,sprint-4
+S34,E5,Story,Security hardening,"Rate limiting, Helmet headers, OWASP Top 10 review.",2,High,sprint-4
+S35,E5,Story,Account deletion,Delete all personal data within 24 hours.,1,Medium,sprint-4
+S36,E5,Story,End-to-end tests,"12 Playwright journeys across Chrome, Firefox and WebKit.",2,Medium,sprint-4
+S37,E5,Story,Two-week trial with 12 students,"Run trial, collect check-ins and survey (including SUS).",2,Highest,sprint-4
+S38,E6,Story,Video calls inside the app,"As a student, I want video calls inside the app.",8,Low,later
+S39,E6,Story,Dark mode,Dark colour theme.,3,Lowest,later
+S40,E6,Story,Rate study partners,Parked: risk of unkind ratings.,5,Lowest,later
+S41,E6,Story,AI-generated study plans,Parked idea from sprint review.,8,Lowest,later
+S42,E6,Story,Group check-in summary,Show who checked in after a session (v1.1).,2,Low,later

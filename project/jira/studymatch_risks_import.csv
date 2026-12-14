@@ -1,0 +1,41 @@
+Issue Type,Summary,Description,Priority,Labels
+Task,R1: Not enough students in a unit to match well,"Likelihood: High
+Impact: High
+Owner: Priya (PO)
+Mitigation: Launch in large units first. Unit board. Allow groups of two.",Highest,risk
+Task,R2: Privacy or data security problem,"Likelihood: Medium
+Impact: High
+Owner: Liam (developer)
+Mitigation: Collect only what is needed. Hide details until a match is accepted. Security review before trial.",High,risk
+Task,R3: Students sign up but do not use it,"Likelihood: Medium
+Impact: High
+Owner: Priya (PO)
+Mitigation: Short sign-up, reminders and check-ins. Act on feedback every sprint.",High,risk
+Task,R4: Scope creep,"Likelihood: Medium
+Impact: Medium
+Owner: Priya (PO)
+Mitigation: New ideas go on the backlog and are ranked, never added to a running sprint.",Medium,risk
+Task,R5: Unsafe or disrespectful behaviour,"Likelihood: Low
+Impact: High
+Owner: Daniel (tester)
+Mitigation: University email only, report button, public or online session locations.",Medium,risk
+Task,R6: Not enough time with real students to test,"Likelihood: Medium
+Impact: Medium
+Owner: Chloe (UX)
+Mitigation: Book a standing group of student testers in week 4.",Medium,risk
+Task,R7: Team member unavailable,"Likelihood: Low
+Impact: Medium
+Owner: Madan (Scrum Master)
+Mitigation: Every story assigned in Jira and every pull request reviewed by a second person, so someone else always knows the work.",Low,risk
+Task,R8: University SSO not available,"Likelihood: High
+Impact: Medium
+Owner: Madan (Scrum Master)
+Mitigation: Switch to university email code sign-up.",High,risk
+Task,R9: Free hosting sleeps and slows the first load,"Likelihood: Medium
+Impact: Low
+Owner: Liam (developer)
+Mitigation: Health-check ping and a loading screen.",Low,risk
+Task,R10: Project tool free plan limits,"Likelihood: High
+Impact: Low
+Owner: Madan (Scrum Master)
+Mitigation: Moved from monday.com to Jira Software free plan in Sprint 1.",Medium,risk
